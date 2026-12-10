@@ -12,7 +12,7 @@
 - 后端风格：RESTful 资源接口 + 路由 / 控制器 / 模型分层。
 - 本地地址：<http://localhost:216>
 - GitHub：<https://github.com/Lijiaming-ark/24001010216ljm-final-homework>
-- 发布分支：`apple-web`
+- 发布分支：`main`（由本地 `apple-web` 分支推送）
 - 项目说明：[README.md](./README.md)
 - 接口文档：[backend/ljm_interface.md](./backend/ljm_interface.md)
 - 数据库重建文档：[backend/ljm_database.md](./backend/ljm_database.md)
